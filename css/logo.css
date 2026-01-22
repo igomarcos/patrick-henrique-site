@@ -1,0 +1,37 @@
+
+/* styles.css */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: #333;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.imgLogo {
+    max-width: 100%; /* A imagem não deve ultrapassar a largura do contêiner */
+    height: auto;    /* Mantém a proporção original da imagem */
+}
+
+/* Estilos específicos para diferentes tamanhos de tela */
+@media (max-width: 600px) {
+    .imgLogo {
+        width: 80%; /* Largura da imagem em telas pequenas (mobile) */
+    }
+}
+
+@media (min-width: 601px) and (max-width: 1024px) {
+    .imgLogo {
+        width: 60%; /* Largura da imagem em tablets */
+    }
+}
+
+@media (min-width: 1025px) {
+    .imgLogo {
+        width: 40%; /* Largura da imagem em desktops */
+    }
+}
